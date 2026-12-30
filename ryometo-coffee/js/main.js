@@ -57,7 +57,7 @@ const MENU = [
   [
     "Iced Latte",
     "Iced Coffee",
-    3.25,
+    3.75,
     "iced",
     "Espresso and cold milk over ice.",
   ],
