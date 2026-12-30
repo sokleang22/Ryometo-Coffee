@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Us | Ryometo Coffee, Siem Reap</title>
+    <meta name="description" content="The story, craft and atmosphere of Ryometo Coffee in Siem Reap.">
+    <meta property="og:title" content="About Us | Ryometo Coffee">
+    <meta property="og:description" content="The story, craft and atmosphere of Ryometo Coffee in Siem Reap.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="loader">Ryometo</div>
+    <header class="nav"><a class="logo" href="index.html">Ryometo <small>coffee</small></a>
+        <button class="burger" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <nav><a href="index.html">Home</a><a href="about.html" aria-current=page>About</a><a href="menu.html">Menu</a><a
+                href="gallery.html">Gallery</a><a href="contact.html">Contact</a><button class="link" data-cart>Order
+                (<span class="count">0</span>)</button></nav>
+    </header>
+    <main>
+        <section class="wrap intro">
+            <h1>About Ryometo</h1>
+            <p>A specialty coffee shop shaped around small, considered moments.</p>
+        </section>
+        <div class="wrap"><img data-img="cafe" alt="Cafe interior" class="wide" loading="eager" decoding="async"></div>
+        <section class="wrap split  reveal"><img data-img="cup" alt="Coffee cup" class="arch" loading="lazy"
+                decoding="async">
+            <div>
+                <h2>Our story</h2>
+                <p>[Add your story here: who started Ryometo Coffee, when, and what inspired it.]</p>
+            </div>
+        </section>
+        <section class="wrap split flip reveal"><img data-img="beans" alt="Coffee beans" class="arch" loading="lazy"
+                decoding="async">
+            <div>
+                <h2>Philosophy and passion</h2>
+                <p>Coffee rewards attention. We aim for clarity in the cup and warmth across the counter.</p>
+            </div>
+        </section>
+        <section class="wrap split  reveal"><img data-img="pour" alt="Pouring coffee" class="arch" loading="lazy"
+                decoding="async">
+            <div>
+                <h2>Ingredients and craft</h2>
+                <p>Fresh grinding, weighed doses and textured milk. [Add your bean origin, roaster and local suppliers.]
+                </p>
+            </div>
+        </section>
+        <section class="wrap split flip reveal"><img data-img="interior" alt="Cafe seating" class="arch" loading="lazy"
+                decoding="async">
+            <div>
+                <h2>Atmosphere and experience</h2>
+                <p>Come to read, work or catch up. Stay for one cup or the whole afternoon.</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap cols">
+            <div>
+                <p class="logo">Ryometo <small>coffee</small></p>
+                <p>Specialty coffee in Siem Reap, Cambodia.</p>
+            </div>
+            <div>
+                <h3>Visit</h3>
+                <p data-c="address"></p>
+                <p data-c="hours"></p>
+            </div>
+            <div>
+                <h3>Say hello</h3>
+                <p data-c="phone"></p>
+                <p data-c="email"></p>
+                <p><a data-social="facebook">Facebook</a> <a data-social="instagram">Instagram</a> <a
+                        data-social="tiktok">TikTok</a></p>
+            </div>
+        </div>
+        <p class="wrap">© <span id="year"></span> Ryometo Coffee</p>
+    </footer>
+    <button class="top" aria-label="Back to top">↑</button>
+    <dialog id="modal"><button class="close" aria-label="Close">×</button>
+        <div></div>
+    </dialog>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu | Ryometo Coffee, Siem Reap</title>
+<meta name="description" content="Espresso, hot and iced coffee, signature drinks, tea, pastries and desserts.">
+<meta property="og:title" content="Menu | Ryometo Coffee">
+<meta property="og:description" content="Espresso, hot and iced coffee, signature drinks, tea, pastries and desserts.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="loader">Ryometo</div>
+<header class="nav"><a class="logo" href="index.html">Ryometo <small>coffee</small></a>
+<button class="burger" aria-label="Open navigation" aria-expanded="false">☰</button>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html" aria-current=page>Menu</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><button class="link" data-cart>Order (<span class="count">0</span>)</button></nav></header>
+<main><section class="wrap intro"><h1>Our menu</h1><p>Sample items and prices in USD. Select a photo for details.</p></section><section class="wrap"><input type="search" id="search" placeholder="Search the menu" aria-label="Search the menu"><div id="filters"></div><div class="grid" id="menu"></div><p id="none" hidden>No items match. Try another word or choose All.</p></section></main>
+<footer><div class="wrap cols">
+<div><p class="logo">Ryometo <small>coffee</small></p><p>Specialty coffee in Siem Reap, Cambodia.</p></div>
+<div><h3>Visit</h3><p data-c="address"></p><p data-c="hours"></p></div>
+<div><h3>Say hello</h3><p data-c="phone"></p><p data-c="email"></p><p><a data-social="facebook">Facebook</a> <a data-social="instagram">Instagram</a> <a data-social="tiktok">TikTok</a></p></div>
+</div><p class="wrap">© <span id="year"></span> Ryometo Coffee</p></footer>
+<button class="top" aria-label="Back to top">↑</button>
+<dialog id="modal"><button class="close" aria-label="Close">×</button><div></div></dialog>
+<script src="js/main.js"></script>
+</body>
+</html>

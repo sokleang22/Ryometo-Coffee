@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gallery | Ryometo Coffee, Siem Reap</title>
+    <meta name="description" content="Photography of coffee, drinks, desserts and cafe spaces.">
+    <meta property="og:title" content="Gallery | Ryometo Coffee">
+    <meta property="og:description" content="Photography of coffee, drinks, desserts and cafe spaces.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="loader">Ryometo</div>
+    <header class="nav"><a class="logo" href="index.html">Ryometo <small>coffee</small></a>
+        <button class="burger" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a
+                href="gallery.html" aria-current=page>Gallery</a><a href="contact.html">Contact</a><button class="link"
+                data-cart>Order (<span class="count">0</span>)</button></nav>
+    </header>
+    <main>
+        <section class="wrap intro">
+            <h1>Gallery</h1>
+            <p>Illustrative photography. Select an image to enlarge it.</p>
+        </section>
+        <section class="wrap gallery"><button class="shot reveal" aria-label="Enlarge Coffee"><img data-img="hero"
+                    alt="Coffee" class="" loading="lazy" decoding="async"></button><button class="shot reveal"
+                aria-label="Enlarge Interior"><img data-img="cafe" alt="Interior" class="" loading="lazy"
+                    decoding="async"></button><button class="shot reveal" aria-label="Enlarge Cafe exterior"><img
+                    data-img="exterior" alt="Cafe exterior" class="" loading="lazy" decoding="async"></button><button
+                class="shot reveal" aria-label="Enlarge Iced coffee"><img data-img="iced" alt="Iced coffee" class=""
+                    loading="lazy" decoding="async"></button><button class="shot reveal"
+                aria-label="Enlarge Croissant"><img data-img="croissant" alt="Croissant" class="" loading="lazy"
+                    decoding="async"></button><button class="shot reveal" aria-label="Enlarge Seating"><img
+                    data-img="interior" alt="Seating" class="" loading="lazy" decoding="async"></button><button
+                class="shot reveal" aria-label="Enlarge Brewing"><img data-img="pour" alt="Brewing" class=""
+                    loading="lazy" decoding="async"></button><button class="shot reveal"
+                aria-label="Enlarge Matcha"><img data-img="matcha" alt="Matcha" class="" loading="lazy"
+                    decoding="async"></button><button class="shot reveal" aria-label="Enlarge Dessert"><img
+                    data-img="cake" alt="Dessert" class="" loading="lazy" decoding="async"></button></section>
+    </main>
+    <footer>
+        <div class="wrap cols">
+            <div>
+                <p class="logo">Ryometo <small>coffee</small></p>
+                <p>Specialty coffee in Siem Reap, Cambodia.</p>
+            </div>
+            <div>
+                <h3>Visit</h3>
+                <p data-c="address"></p>
+                <p data-c="hours"></p>
+            </div>
+            <div>
+                <h3>Say hello</h3>
+                <p data-c="phone"></p>
+                <p data-c="email"></p>
+                <p><a data-social="facebook">Facebook</a> <a data-social="instagram">Instagram</a> <a
+                        data-social="tiktok">TikTok</a></p>
+            </div>
+        </div>
+        <p class="wrap">© <span id="year"></span> Ryometo Coffee</p>
+    </footer>
+    <button class="top" aria-label="Back to top">↑</button>
+    <dialog id="modal"><button class="close" aria-label="Close">×</button>
+        <div></div>
+    </dialog>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

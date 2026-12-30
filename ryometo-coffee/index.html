@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>A Moment of Coffee | Ryometo Coffee, Siem Reap</title>
+    <meta name="description" content="Specialty coffee, signature drinks and pastries in Siem Reap, Cambodia.">
+    <meta property="og:title" content="A Moment of Coffee | Ryometo Coffee">
+    <meta property="og:description" content="Specialty coffee, signature drinks and pastries in Siem Reap, Cambodia.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="loader">Ryometo</div>
+    <header class="nav"><a class="logo" href="index.html">Ryometo <small>coffee</small></a>
+        <button class="burger" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <nav><a href="index.html" aria-current=page>Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a
+                href="gallery.html">Gallery</a><a href="contact.html">Contact</a><button class="link" data-cart>Order
+                (<span class="count">0</span>)</button></nav>
+    </header>
+    <main>
+        <section class="hero"><img data-img="hero" alt="Cup of coffee in warm light" class="slide" loading="eager"
+                decoding="async"><img data-img="beans" alt="Roasted coffee beans" class="slide" loading="lazy"
+                decoding="async"><img data-img="cafe" alt="Sunlit cafe interior" class="slide" loading="lazy"
+                decoding="async">
+            <div>
+                <h1>A Moment of Coffee, A Touch of Elegance.</h1><a class="btn light" href="menu.html">Explore our
+                    menu</a>
+            </div>
+        </section>
+        <section class="wrap intro reveal">
+            <h2>Slow down in Siem Reap</h2>
+            <p>Ryometo Coffee is a quiet place for carefully made coffee, good pastry and unhurried conversation.</p>
+        </section>
+        <section class="wrap reveal">
+            <h2>From our bar</h2>
+            <div class="grid" id="featured"></div>
+        </section>
+        <section class="wrap split  reveal"><img data-img="pour" alt="Hand pouring coffee" class="arch" loading="lazy"
+                decoding="async">
+            <div>
+                <h2>Our philosophy</h2>
+                <p>Choose good beans, measure with care and give each cup the time it needs.</p><a class="btn"
+                    href="about.html">Read about us</a>
+            </div>
+        </section>
+        <section class="wrap split flip reveal"><img data-img="interior" alt="Cafe seating" class="arch" loading="lazy"
+                decoding="async">
+            <div>
+                <h2>A room to linger in</h2>
+                <p>Soft light, natural textures and space between tables.</p><a class="btn" href="gallery.html">View the
+                    gallery</a>
+            </div>
+        </section>
+        <section class="wrap">
+            <h2>Kind words</h2>
+            <div class="grid">
+                <blockquote class="reveal">
+                    <p>“A calm corner and a beautifully balanced flat white.”</p><cite>Sample testimonial</cite>
+                </blockquote>
+                <blockquote class="reveal">
+                    <p>“The iced drinks are just right for a warm afternoon.”</p><cite>Sample testimonial</cite>
+                </blockquote>
+                <blockquote class="reveal">
+                    <p>“Unhurried service and a room I wanted to stay in.”</p><cite>Sample testimonial</cite>
+                </blockquote>
+            </div>
+        </section>
+        <section class="band">
+            <div class="wrap cols reveal">
+                <div>
+                    <h2>Find us in Siem Reap</h2>
+                    <p data-c="address"></p>
+                    <p data-c="hours"></p><a class="btn" href="contact.html">Plan your visit</a>
+                </div><iframe class="map" title="Map" loading="lazy"></iframe>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap cols">
+            <div>
+                <p class="logo">Ryometo <small>coffee</small></p>
+                <p>Specialty coffee in Siem Reap, Cambodia.</p>
+            </div>
+            <div>
+                <h3>Visit</h3>
+                <p data-c="address"></p>
+                <p data-c="hours"></p>
+            </div>
+            <div>
+                <h3>Say hello</h3>
+                <p data-c="phone"></p>
+                <p data-c="email"></p>
+                <p><a data-social="facebook">Facebook</a> <a data-social="instagram">Instagram</a> <a
+                        data-social="tiktok">TikTok</a></p>
+            </div>
+        </div>
+        <p class="wrap">© <span id="year"></span> Ryometo Coffee</p>
+    </footer>
+    <button class="top" aria-label="Back to top">↑</button>
+    <dialog id="modal"><button class="close" aria-label="Close">×</button>
+        <div></div>
+    </dialog>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
