@@ -71,7 +71,7 @@ const MENU = [
   [
     "Palm Sugar Latte",
     "Signature Drinks",
-    3.75,
+    4,
     "signature",
     "Espresso, milk and Cambodian-style palm sugar.",
   ],
