@@ -93,7 +93,7 @@ const MENU = [
   [
     "Butter Croissant",
     "Pastries & Desserts",
-    2.5,
+    2,
     "croissant",
     "Flaky layers with a golden crust.",
   ],
